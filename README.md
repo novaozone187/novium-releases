@@ -22,8 +22,8 @@ Unified binary distribution, auto-updater feeds (`feeds/`), and daemon bundles f
 | **Novium Horizon** | `v0.3.63` | Windows x64 | [`feeds/horizon/latest.yml`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/horizon/latest.yml) |
 | **Novium Pulsar** | `pulsar-v0.1.4` | Windows x64 | [`feeds/pulsar/latest.yml`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/pulsar/latest.yml) |
 | **Novium BlackEye** | `blackeye-v0.1.1` | Windows x64 | [`feeds/blackeye/latest.yml`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/blackeye/latest.yml) |
-| **Pulsar Daemon** | `pulsar-daemon-v0.1.1` | Win x64 / Linux x64 | [`feeds/daemons/pulsar-daemon.json`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/daemons/pulsar-daemon.json) |
-| **BlackEye Daemon** | `blackeye-daemon-v0.1.1` | Win x64 / Linux x64 | [`feeds/daemons/blackeye-daemon.json`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/daemons/blackeye-daemon.json) |
+| **Pulsar Daemon** | `pulsar-daemon-v0.1.2` | Win x64 / Linux x64 | [`feeds/daemons/pulsar-daemon.json`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/daemons/pulsar-daemon.json) |
+| **BlackEye Daemon** | `blackeye-daemon-v0.1.2` | Win x64 / Linux x64 | [`feeds/daemons/blackeye-daemon.json`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/daemons/blackeye-daemon.json) |
 
 > [!NOTE]
 > **Windows SmartScreen Notice:** Because Novium is a free, non-commercial open-source project without a commercial EV code-signing certificate (§§ 106–112 BGB), Windows SmartScreen may prompt on unsigned `.exe` installers. Click **"More info"** → **"Run anyway"** to proceed.
@@ -79,33 +79,33 @@ Unified binary distribution, auto-updater feeds (`feeds/`), and daemon bundles f
 | Windows 10/11 x64 | One-Click NSIS Installer (.exe) | [Novium-BlackEye-Setup-0.1.1.exe](https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.1/Novium-BlackEye-Setup-0.1.1.exe) | 80.7 MB | `4e21475b2f7f76471d1d61c56b5829a124b1d80372a9c1b2cc45ca8396a7f6f4` |
 | Windows 10/11 x64 | Compatibility Alias (.exe) | [Novium.BlackEye.Setup.0.1.1.exe](https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.1/Novium.BlackEye.Setup.0.1.1.exe) | 80.7 MB | `4e21475b2f7f76471d1d61c56b5829a124b1d80372a9c1b2cc45ca8396a7f6f4` |
 | Windows 10/11 x64 | Differential Blockmap | [Novium-BlackEye-Setup-0.1.1.exe.blockmap](https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.1/Novium-BlackEye-Setup-0.1.1.exe.blockmap) | 86.1 KB | `bf0b7ab7095487e7c18e764df9bee7c456897e827f5b87305ac5b2f4adcb462f` |
-| Auto-Updater | Electron Updater Feed | [blackeye.yml](https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.1/blackeye.yml) | 358 B | `cd610c071b8887b309a66675e58015a0d9110036fa9c18400b2fc778ae0b4cf6` |
+| Auto-Updater | Electron Updater Feed | [latest.yml](https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.1/latest.yml) | 358 B | `cd610c071b8887b309a66675e58015a0d9110036fa9c18400b2fc778ae0b4cf6` |
 
 ---
 
-## Daemon Feed: pulsar-daemon (`pulsar-daemon-v0.1.1`)
+## Daemon Feed: pulsar-daemon (`pulsar-daemon-v0.1.2`)
 
-- **Release Page:** [pulsar-daemon v0.1.1](https://github.com/novaozone187/novium-releases/releases/tag/pulsar-daemon-v0.1.1)
+- **Release Page:** [pulsar-daemon v0.1.2](https://github.com/novaozone187/novium-releases/releases/tag/pulsar-daemon-v0.1.2)
 - **Published:** `2026-11-28`
 - **Daemon Feed:** [`feeds/daemons/pulsar-daemon.json`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/daemons/pulsar-daemon.json)
 
 | Platform | Package | File | Size | SHA-256 |
 |---|---|---|---|---|
-| `win32-x64` | Daemon Bundle | [pulsar-daemon-0.1.1-win32-x64.zip](https://github.com/novaozone187/novium-releases/releases/download/pulsar-daemon-v0.1.1/pulsar-daemon-0.1.1-win32-x64.zip) | 5.0 MB | `42a0ceb015fcd46720dcb80877aec379e051225485955781a977eddd03fdf61c` |
-| `linux-x64` | Daemon Bundle | [pulsar-daemon-0.1.1-linux-x64.tar.gz](https://github.com/novaozone187/novium-releases/releases/download/pulsar-daemon-v0.1.1/pulsar-daemon-0.1.1-linux-x64.tar.gz) | 4.8 MB | `e46ba24531cd0f7f9b29dd9416646a994c1c18fed2902a3ac0671d295b28c4d2` |
+| `win32-x64` | Daemon Bundle | [pulsar-daemon-0.1.2-win32-x64.zip](https://github.com/novaozone187/novium-releases/releases/download/pulsar-daemon-v0.1.2/pulsar-daemon-0.1.2-win32-x64.zip) | 5.0 MB | `f6481032b74790044d3756a0ef0af549c9f67e50b7513729c496bda50e80c5c3` |
+| `linux-x64` | Daemon Bundle | [pulsar-daemon-0.1.2-linux-x64.tar.gz](https://github.com/novaozone187/novium-releases/releases/download/pulsar-daemon-v0.1.2/pulsar-daemon-0.1.2-linux-x64.tar.gz) | 4.8 MB | `756ce9aa0407754e0173abe6199fbfce6da15773fa55a65aa6105b0f90c5ba43` |
 
 ---
 
-## Daemon Feed: blackeye-daemon (`blackeye-daemon-v0.1.1`)
+## Daemon Feed: blackeye-daemon (`blackeye-daemon-v0.1.2`)
 
-- **Release Page:** [blackeye-daemon v0.1.1](https://github.com/novaozone187/novium-releases/releases/tag/blackeye-daemon-v0.1.1)
+- **Release Page:** [blackeye-daemon v0.1.2](https://github.com/novaozone187/novium-releases/releases/tag/blackeye-daemon-v0.1.2)
 - **Published:** `2026-11-28`
 - **Daemon Feed:** [`feeds/daemons/blackeye-daemon.json`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/daemons/blackeye-daemon.json)
 
 | Platform | Package | File | Size | SHA-256 |
 |---|---|---|---|---|
-| `win32-x64` | Daemon Bundle | [blackeye-daemon-0.1.1-win32-x64.zip](https://github.com/novaozone187/novium-releases/releases/download/blackeye-daemon-v0.1.1/blackeye-daemon-0.1.1-win32-x64.zip) | 5.0 MB | `a07fd277eec732d4c5dd95b5d4152c79a36f18fe5b1640198cccbad075715f6f` |
-| `linux-x64` | Daemon Bundle | [blackeye-daemon-0.1.1-linux-x64.tar.gz](https://github.com/novaozone187/novium-releases/releases/download/blackeye-daemon-v0.1.1/blackeye-daemon-0.1.1-linux-x64.tar.gz) | 4.8 MB | `c6d1d1b4cee03c99b77dd8e0e4fdb109c8d534dfb63ab72e5ee319ed0d6b4045` |
+| `win32-x64` | Daemon Bundle | [blackeye-daemon-0.1.2-win32-x64.zip](https://github.com/novaozone187/novium-releases/releases/download/blackeye-daemon-v0.1.2/blackeye-daemon-0.1.2-win32-x64.zip) | 5.0 MB | `a5b4b28eae48cb5d9210c25ae5711021b11ff475e666acbff4ed7277bea99f71` |
+| `linux-x64` | Daemon Bundle | [blackeye-daemon-0.1.2-linux-x64.tar.gz](https://github.com/novaozone187/novium-releases/releases/download/blackeye-daemon-v0.1.2/blackeye-daemon-0.1.2-linux-x64.tar.gz) | 4.8 MB | `6d79bd9abe319985517e8ea38110e5e6948fd154411ca4a34eb4112f5d17ff46` |
 
 ---
 
