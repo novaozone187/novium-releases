@@ -3,7 +3,7 @@
 # Novium Releases
 
 [![Latest Horizon](https://img.shields.io/badge/HORIZON-v0.3.63-10b981?style=for-the-badge&labelColor=050608)](https://github.com/novaozone187/novium-releases/releases/latest)
-[![Latest Pulsar](https://img.shields.io/badge/PULSAR-v0.1.4-38bdf8?style=for-the-badge&labelColor=050608)](https://github.com/novaozone187/novium-releases/releases/tag/pulsar-v0.1.4)
+[![Latest Pulsar](https://img.shields.io/badge/PULSAR-v0.1.5-38bdf8?style=for-the-badge&labelColor=050608)](https://github.com/novaozone187/novium-releases/releases/tag/pulsar-v0.1.5)
 [![Latest BlackEye](https://img.shields.io/badge/BLACKEYE-v0.1.2-ef4444?style=for-the-badge&labelColor=050608)](https://github.com/novaozone187/novium-releases/releases/tag/blackeye-v0.1.2)
 [![Downloads Page](https://img.shields.io/badge/WEBSITE-DOWNLOADS-f4f4f5?style=for-the-badge&labelColor=050608)](https://noviumecosystem.vercel.app/download)
 
@@ -20,7 +20,7 @@ Unified binary distribution, auto-updater feeds (`feeds/`), and daemon bundles f
 | Component | Latest Tag | Platforms | Update Feed |
 |---|---|---|---|
 | **Novium Horizon** | `v0.3.63` | Windows x64 | [`feeds/horizon/latest.yml`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/horizon/latest.yml) |
-| **Novium Pulsar** | `pulsar-v0.1.4` | Windows x64 | [`feeds/pulsar/latest.yml`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/pulsar/latest.yml) |
+| **Novium Pulsar** | `pulsar-v0.1.5` | Windows x64 | [`feeds/pulsar/latest.yml`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/pulsar/latest.yml) |
 | **Novium BlackEye** | `blackeye-v0.1.2` | Windows x64 | [`feeds/blackeye/latest.yml`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/blackeye/latest.yml) |
 | **Pulsar Daemon** | `pulsar-daemon-v0.1.2` | Win x64 / Linux x64 | [`feeds/daemons/pulsar-daemon.json`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/daemons/pulsar-daemon.json) |
 | **BlackEye Daemon** | `blackeye-daemon-v0.1.2` | Win x64 / Linux x64 | [`feeds/daemons/blackeye-daemon.json`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/daemons/blackeye-daemon.json) |
@@ -53,18 +53,18 @@ Unified binary distribution, auto-updater feeds (`feeds/`), and daemon bundles f
 
 ---
 
-## Latest Release: Novium Pulsar (`pulsar-v0.1.4`)
+## Latest Release: Novium Pulsar (`pulsar-v0.1.5`)
 
-- **Release Page:** [Novium Pulsar v0.1.4](https://github.com/novaozone187/novium-releases/releases/tag/pulsar-v0.1.4)
+- **Release Page:** [Novium Pulsar v0.1.5](https://github.com/novaozone187/novium-releases/releases/tag/pulsar-v0.1.5)
 - **Published:** `2026-11-28`
 - **Updater Feed:** [`feeds/pulsar/latest.yml`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/pulsar/latest.yml)
 
 | Target | Package | File | Size | SHA-256 |
 |---|---|---|---|---|
-| Windows 10/11 x64 | One-Click NSIS Installer (.exe) | [Novium-Pulsar-Setup-0.1.4.exe](https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.4/Novium-Pulsar-Setup-0.1.4.exe) | 98.2 MB | `90a736dbadbddb84c372d3028cf0ce5c02c8490606783bcdf3c42534bbfa61d8` |
-| Windows 10/11 x64 | Compatibility Alias (.exe) | [Novium.Pulsar.Setup.0.1.4.exe](https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.4/Novium.Pulsar.Setup.0.1.4.exe) | 98.2 MB | `90a736dbadbddb84c372d3028cf0ce5c02c8490606783bcdf3c42534bbfa61d8` |
-| Windows 10/11 x64 | Differential Blockmap | [Novium-Pulsar-Setup-0.1.4.exe.blockmap](https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.4/Novium-Pulsar-Setup-0.1.4.exe.blockmap) | 105.1 KB | `0b09e4100fadfe261daf418c6ad035b396e43bb62cfc92e38bac2de14ee4bd3f` |
-| Auto-Updater | Electron Updater Feed | [latest.yml](https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.4/latest.yml) | 355 B | `5d5989aa2aa57023bd74f2ad63ffee32ae842477b9ec2dbb6063a4b9420ef6ef` |
+| Windows 10/11 x64 | One-Click NSIS Installer (.exe) | [Novium-Pulsar-Setup-0.1.5.exe](https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.5/Novium-Pulsar-Setup-0.1.5.exe) | 98.3 MB | `c56c82c62606590fbab957e1900e560a74c924f3fdd27f475b0c0a6daa558f3b` |
+| Windows 10/11 x64 | Compatibility Alias (.exe) | [Novium.Pulsar.Setup.0.1.5.exe](https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.5/Novium.Pulsar.Setup.0.1.5.exe) | 98.3 MB | `c56c82c62606590fbab957e1900e560a74c924f3fdd27f475b0c0a6daa558f3b` |
+| Windows 10/11 x64 | Differential Blockmap | [Novium-Pulsar-Setup-0.1.5.exe.blockmap](https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.5/Novium-Pulsar-Setup-0.1.5.exe.blockmap) | 104.6 KB | `6b91530e92737edbf23655329d89435cb925ba2c1c4a5c8989a4165eee71875c` |
+| Auto-Updater | Electron Updater Feed | [latest.yml](https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.5/latest.yml) | 355 B | `c20621d707ee47f0634a931ecdef1d476908ed24f6d45fbcf6c343a170f87c01` |
 
 ---
 
