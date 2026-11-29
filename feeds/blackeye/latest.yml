@@ -1,8 +1,8 @@
-version: 0.1.2
+version: 0.1.3
 files:
-  - url: https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.2/Novium-BlackEye-Setup-0.1.2.exe
-    sha512: ehumjYGtcg6bEWfBFkwDKdJ2+FCSaLU+P3PX6intinJRv9GqlA8mFzlq9KXIVzXc3YU9EUWegqm6MPrR3eJFSA==
-    size: 84679830
-path: https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.2/Novium-BlackEye-Setup-0.1.2.exe
-sha512: ehumjYGtcg6bEWfBFkwDKdJ2+FCSaLU+P3PX6intinJRv9GqlA8mFzlq9KXIVzXc3YU9EUWegqm6MPrR3eJFSA==
-releaseDate: '2026-11-28T20:51:35.801Z'
+  - url: https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.3/Novium-BlackEye-Setup-0.1.3.exe
+    sha512: 3hEVWR4J/YhqeGGiP6EWKN8wlfyTsS11zcsjNVvo24t9rRun7CKT1LI7sjAvW/1mB1KVN/MZYnqqOfg+MoHf/A==
+    size: 84680224
+path: https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.3/Novium-BlackEye-Setup-0.1.3.exe
+sha512: 3hEVWR4J/YhqeGGiP6EWKN8wlfyTsS11zcsjNVvo24t9rRun7CKT1LI7sjAvW/1mB1KVN/MZYnqqOfg+MoHf/A==
+releaseDate: '2026-11-29T14:05:35.644Z'
