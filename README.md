@@ -73,6 +73,8 @@ Unified binary distribution, auto-updater feeds (`feeds/`), and daemon bundles f
 
 | Target | Package | File | Size | SHA-256 |
 |---|---|---|---|---|
+| Windows 10/11 x64 | One-Click NSIS Installer (.exe) | [Novium-BlackEye-Setup-0.1.10.exe](https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.10/Novium-BlackEye-Setup-0.1.10.exe) | 80.8 MB | `e24d437f140f070082a88b8b6040df6cbd7a6a2531b552239f25c9c13e20edb3` |
+| Windows 10/11 x64 | Differential Blockmap | [Novium-BlackEye-Setup-0.1.10.exe.blockmap](https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.10/Novium-BlackEye-Setup-0.1.10.exe.blockmap) | 86.1 KB | `cb839bc825c8b20dc5ee2040e9b216d5552e2a978829d668133341287d53ecb3` |
 | Auto-Updater | Electron Updater Feed | [blackeye.yml](https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.10/blackeye.yml) | 361 B | `bedd3770858e6a11cf9e99c2cc036f6abc7f7315dd6edad045a3285273746b49` |
 
 ---
