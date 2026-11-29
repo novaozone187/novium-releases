@@ -58,6 +58,8 @@ Unified binary distribution, auto-updater feeds (`feeds/`), and daemon bundles f
 
 | Target | Package | File | Size | SHA-256 |
 |---|---|---|---|---|
+| Windows 10/11 x64 | One-Click NSIS Installer (.exe) | [Novium-Pulsar-Setup-0.1.14.exe](https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.14/Novium-Pulsar-Setup-0.1.14.exe) | 98.3 MB | `1b2dcf9a3d60a0ea14efb9e392402872a2fd1f50f8b409619eec9d6c1b3c9b97` |
+| Windows 10/11 x64 | Differential Blockmap | [Novium-Pulsar-Setup-0.1.14.exe.blockmap](https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.14/Novium-Pulsar-Setup-0.1.14.exe.blockmap) | 104.3 KB | `5428863ed8492aac624ef5a74cf67543013b22347598a23a9990c2af2dec4c16` |
 | Auto-Updater | Electron Updater Feed | [pulsar.yml](https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.14/pulsar.yml) | 358 B | `0716f51347aafa2762ba06ae5bc492759ba368dd5535ae36e3e724b39710dd47` |
 
 ---
