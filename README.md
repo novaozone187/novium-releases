@@ -74,6 +74,8 @@ ovium-blackeye).
 
 | Target | Package | File | Size | SHA-256 |
 |---|---|---|---|---|
+| Windows 10/11 x64 | One-Click NSIS Installer (.exe) | [Novium-BlackEye-Setup-0.1.5.exe](https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.5/Novium-BlackEye-Setup-0.1.5.exe) | 80.8 MB | `1c81d1a57a2dd6333bb1cff240ff5363ca3dcec034cd3c8259058c79b01f0a8a` |
+| Windows 10/11 x64 | Differential Blockmap | [Novium-BlackEye-Setup-0.1.5.exe.blockmap](https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.5/Novium-BlackEye-Setup-0.1.5.exe.blockmap) | 86.2 KB | `14389e80214b2f8545735b489acb88d992edb256ec54ee1a56ae0a35264325e2` |
 | Auto-Updater | Electron Updater Feed | [blackeye.yml](https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.5/blackeye.yml) | 358 B | `71ebe30b45236e6474cc694ac750be07cc550f718ab75672b482890968420e46` |
 
 ---
