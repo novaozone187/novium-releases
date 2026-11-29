@@ -1,4 +1,4 @@
-import fs from 'node:fs/promises';
+﻿import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -102,24 +102,53 @@ function cleanReleaseBody(body) {
     .trim();
 }
 
+function parseSemverTuple(tag) {
+  const m = String(tag || '').match(/(\d+)\.(\d+)\.(\d+)/);
+  if (!m) return [0, 0, 0];
+  return [parseInt(m[1], 10) || 0, parseInt(m[2], 10) || 0, parseInt(m[3], 10) || 0];
+}
+
+function sortBySemverDesc(list) {
+  return [...list].sort((a, b) => {
+    const va = parseSemverTuple(a.tag_name);
+    const vb = parseSemverTuple(b.tag_name);
+    for (let i = 0; i < 3; i++) {
+      if (vb[i] !== va[i]) return vb[i] - va[i];
+    }
+    const ta = new Date(a.published_at || a.created_at || 0).getTime();
+    const tb = new Date(b.published_at || b.created_at || 0).getTime();
+    return tb - ta;
+  });
+}
+
 function classifyReleases(releases) {
   const published = releases.filter((r) => !r.draft && !r.prerelease);
-  const pulsarDaemonReleases = published.filter((r) => String(r.tag_name || '').startsWith('pulsar-daemon-'));
-  const blackeyeDaemonReleases = published.filter((r) => String(r.tag_name || '').startsWith('blackeye-daemon-'));
-  const pulsarReleases = published.filter(
-    (r) => String(r.tag_name || '').startsWith('pulsar-') && !String(r.tag_name || '').startsWith('pulsar-daemon-'),
+  const pulsarDaemonReleases = sortBySemverDesc(
+    published.filter((r) => String(r.tag_name || '').startsWith('pulsar-daemon-')),
   );
-  const blackeyeReleases = published.filter(
-    (r) => String(r.tag_name || '').startsWith('blackeye-') && !String(r.tag_name || '').startsWith('blackeye-daemon-'),
+  const blackeyeDaemonReleases = sortBySemverDesc(
+    published.filter((r) => String(r.tag_name || '').startsWith('blackeye-daemon-')),
   );
-  const horizonReleases = published.filter((r) => {
-    const t = String(r.tag_name || '');
-    return (
-      !t.startsWith('pulsar-') &&
-      !t.startsWith('blackeye-') &&
-      (t.startsWith('v') || t.startsWith('horizon-'))
-    );
-  });
+  const pulsarReleases = sortBySemverDesc(
+    published.filter(
+      (r) => String(r.tag_name || '').startsWith('pulsar-') && !String(r.tag_name || '').startsWith('pulsar-daemon-'),
+    ),
+  );
+  const blackeyeReleases = sortBySemverDesc(
+    published.filter(
+      (r) => String(r.tag_name || '').startsWith('blackeye-') && !String(r.tag_name || '').startsWith('blackeye-daemon-'),
+    ),
+  );
+  const horizonReleases = sortBySemverDesc(
+    published.filter((r) => {
+      const t = String(r.tag_name || '');
+      return (
+        !t.startsWith('pulsar-') &&
+        !t.startsWith('blackeye-') &&
+        (t.startsWith('v') || t.startsWith('horizon-'))
+      );
+    }),
+  );
   return {
     horizonReleases,
     pulsarReleases,
@@ -129,10 +158,21 @@ function classifyReleases(releases) {
   };
 }
 
+async function fetchAllReleases() {
+  const all = [];
+  for (let page = 1; page <= 5; page++) {
+    const batch = await fetchJson(`https://api.github.com/repos/${REPO}/releases?per_page=100&page=${page}`);
+    if (!Array.isArray(batch) || batch.length === 0) break;
+    all.push(...batch);
+    if (batch.length < 100) break;
+  }
+  return all;
+}
+
 async function getReleasesWithRetry() {
   const maxAttempts = waitForAssets ? 5 : 1;
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
-    const releases = await fetchJson(`https://api.github.com/repos/${REPO}/releases?per_page=30`);
+    const releases = await fetchAllReleases();
     const classified = classifyReleases(releases);
     const latestHorizon = classified.horizonReleases[0];
     if (!latestHorizon) throw new Error('No published Horizon releases found.');
