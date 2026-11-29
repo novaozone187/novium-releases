@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T19:51:21.922Z",
+  "generatedAt": "2026-11-29T19:52:47.771Z",
   "apps": {
     "horizon": {
       "version": "0.3.74",
@@ -21,7 +21,14 @@
       "tag": "pulsar-v0.1.13",
       "publishedAt": "2026-11-29T19:51:08Z",
       "feedUrl": "https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/pulsar/latest.yml",
-      "platforms": {}
+      "platforms": {
+        "win32-x64": {
+          "url": "https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.13/Novium-Pulsar-Setup-0.1.13.exe",
+          "sha512": "torWVYCT+ho5PQKeYLDQFdFIZDglJOfgJ31tXqHtzlfM9cY4blOJrb+KUju1Tc2rsJfNifjIXMnG4ri2DIkDJw==",
+          "sha256": "dec6694a560416f0013dddc02696fea4acb531b09c85537d0878269e08c2a408",
+          "size": 103066361
+        }
+      }
     },
     "blackeye": {
       "version": "0.1.8",
