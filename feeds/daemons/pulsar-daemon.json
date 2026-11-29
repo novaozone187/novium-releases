@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
   "name": "pulsar-daemon",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "channel": "stable",
   "protocolVersion": 2,
   "minCompatibleVersion": "0.1.0",
   "runtime": "node-bundle",
-  "publishedAt": "2026-11-29T20:13:41Z",
+  "publishedAt": "2026-11-29T21:28:56Z",
   "releaseNotes": "Leaderless SWIM + HLC CRDT gossip, relay shaping, and elected phone dashboard.",
   "artifacts": {
     "win32-x64": {
-      "url": "https://github.com/novaozone187/novium-releases/releases/download/pulsar-daemon-v0.1.5/pulsar-daemon-0.1.5-win32-x64.zip",
-      "sha256": "a4a747b43a40d344dc24025601e14dddbf03206f8b3b99e8bd4ca4e00141532c",
-      "size": 5240307,
+      "url": "https://github.com/novaozone187/novium-releases/releases/download/pulsar-daemon-v0.1.6/pulsar-daemon-0.1.6-win32-x64.zip",
+      "sha256": "ce315f47c775cb7e2317510288a8e6fdce008308b325690c4fc5d99a22a79b19",
+      "size": 5247385,
       "entrypoint": "bin/pulsar-daemon.cmd"
     },
     "linux-x64": {
-      "url": "https://github.com/novaozone187/novium-releases/releases/download/pulsar-daemon-v0.1.5/pulsar-daemon-0.1.5-linux-x64.tar.gz",
-      "sha256": "b57e3e8fb2a80eb6c9c67280f64b052b89c532b5af6e4895017e5296afe94355",
-      "size": 5087090,
+      "url": "https://github.com/novaozone187/novium-releases/releases/download/pulsar-daemon-v0.1.6/pulsar-daemon-0.1.6-linux-x64.tar.gz",
+      "sha256": "eb74afc000d62d69b9df36b919da33c01a23f95a060ebeee7b9d2ce3b8393ff3",
+      "size": 5093234,
       "entrypoint": "bin/pulsar-daemon"
     }
   }

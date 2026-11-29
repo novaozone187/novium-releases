@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
   "name": "blackeye-daemon",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "channel": "stable",
   "protocolVersion": 2,
   "minCompatibleVersion": "0.1.0",
   "runtime": "node-bundle",
-  "publishedAt": "2026-11-29T20:13:53Z",
+  "publishedAt": "2026-11-29T21:29:08Z",
   "releaseNotes": "Autonomous dual-mode security sentry with Pulsar-linked inspection and OS fallback.",
   "artifacts": {
     "win32-x64": {
-      "url": "https://github.com/novaozone187/novium-releases/releases/download/blackeye-daemon-v0.1.4/blackeye-daemon-0.1.4-win32-x64.zip",
-      "sha256": "b7a62586c5f68270377183bdafe41feee0059523fc44369d0ae20ee8f9808ea5",
-      "size": 5212155,
+      "url": "https://github.com/novaozone187/novium-releases/releases/download/blackeye-daemon-v0.1.5/blackeye-daemon-0.1.5-win32-x64.zip",
+      "sha256": "90c2097e8559ecf7a5274a47b10a0298e5c562b4cdb53a8a5d1b56fcee1acff9",
+      "size": 5212162,
       "entrypoint": "bin/blackeye-daemon.cmd"
     },
     "linux-x64": {
-      "url": "https://github.com/novaozone187/novium-releases/releases/download/blackeye-daemon-v0.1.4/blackeye-daemon-0.1.4-linux-x64.tar.gz",
-      "sha256": "1a49525dcec935691e9234b23971bcc63b7d08027df147bddd4c5c68767309ad",
-      "size": 5061617,
+      "url": "https://github.com/novaozone187/novium-releases/releases/download/blackeye-daemon-v0.1.5/blackeye-daemon-0.1.5-linux-x64.tar.gz",
+      "sha256": "a5a768c110c457b566afd4acb21f0c2754c4540c57704b6d0425f173633647d2",
+      "size": 5061633,
       "entrypoint": "bin/blackeye-daemon"
     }
   }
