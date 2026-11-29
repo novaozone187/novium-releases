@@ -4,7 +4,7 @@
 
 [![Latest Horizon](https://img.shields.io/badge/HORIZON-v0.3.65-10b981?style=for-the-badge&labelColor=050608)](https://github.com/novaozone187/novium-releases/releases/latest)
 [![Latest Pulsar](https://img.shields.io/badge/PULSAR-v0.1.7-38bdf8?style=for-the-badge&labelColor=050608)](https://github.com/novaozone187/novium-releases/releases/tag/pulsar-v0.1.7)
-[![Latest BlackEye](https://img.shields.io/badge/BLACKEYE-v0.1.3-ef4444?style=for-the-badge&labelColor=050608)](https://github.com/novaozone187/novium-releases/releases/tag/blackeye-v0.1.3)
+[![Latest BlackEye](https://img.shields.io/badge/BLACKEYE-v0.1.4-ef4444?style=for-the-badge&labelColor=050608)](https://github.com/novaozone187/novium-releases/releases/tag/blackeye-v0.1.4)
 [![Downloads Page](https://img.shields.io/badge/WEBSITE-DOWNLOADS-f4f4f5?style=for-the-badge&labelColor=050608)](https://noviumecosystem.vercel.app/download)
 
 Unified binary distribution, auto-updater feeds (`feeds/`), and daemon bundles for **Novium Horizon**, **Novium Pulsar**, **Novium BlackEye**, **pulsar-daemon**, and **blackeye-daemon**.
@@ -21,7 +21,7 @@ Unified binary distribution, auto-updater feeds (`feeds/`), and daemon bundles f
 |---|---|---|---|
 | **Novium Horizon** | `v0.3.65` | Windows x64 | [`feeds/horizon/latest.yml`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/horizon/latest.yml) |
 | **Novium Pulsar** | `pulsar-v0.1.7` | Windows x64 | [`feeds/pulsar/latest.yml`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/pulsar/latest.yml) |
-| **Novium BlackEye** | `blackeye-v0.1.3` | Windows x64 | [`feeds/blackeye/latest.yml`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/blackeye/latest.yml) |
+| **Novium BlackEye** | `blackeye-v0.1.4` | Windows x64 | [`feeds/blackeye/latest.yml`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/blackeye/latest.yml) |
 | **Pulsar Daemon** | `pulsar-daemon-v0.1.3` | Win x64 / Linux x64 | [`feeds/daemons/pulsar-daemon.json`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/daemons/pulsar-daemon.json) |
 | **BlackEye Daemon** | `blackeye-daemon-v0.1.3` | Win x64 / Linux x64 | [`feeds/daemons/blackeye-daemon.json`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/daemons/blackeye-daemon.json) |
 
@@ -59,21 +59,21 @@ Unified binary distribution, auto-updater feeds (`feeds/`), and daemon bundles f
 
 | Target | Package | File | Size | SHA-256 |
 |---|---|---|---|---|
+| Windows 10/11 x64 | One-Click NSIS Installer (.exe) | [Novium-Pulsar-Setup-0.1.7.exe](https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.7/Novium-Pulsar-Setup-0.1.7.exe) | 98.3 MB | `26f9544108f31d5b44e71074d5431d6639eb9340beaff3ad81c5ec909f6c97e9` |
+| Windows 10/11 x64 | Differential Blockmap | [Novium-Pulsar-Setup-0.1.7.exe.blockmap](https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.7/Novium-Pulsar-Setup-0.1.7.exe.blockmap) | 104.6 KB | `068af5b00b0a8fc68ac428bd3e845aa6ce5ca5ce12cb4e79b4e149a3be156b54` |
 | Auto-Updater | Electron Updater Feed | [pulsar.yml](https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.7/pulsar.yml) | 355 B | `5b2b7805419daf6a4d0c1e0c4edb61608751f9f9c13b52f55d81948e4ddc342f` |
 
 ---
 
-## Latest Release: Novium BlackEye (`blackeye-v0.1.3`)
+## Latest Release: Novium BlackEye (`blackeye-v0.1.4`)
 
-- **Release Page:** [Novium BlackEye v0.1.3](https://github.com/novaozone187/novium-releases/releases/tag/blackeye-v0.1.3)
+- **Release Page:** [Novium BlackEye v0.1.4](https://github.com/novaozone187/novium-releases/releases/tag/blackeye-v0.1.4)
 - **Published:** `2026-11-29`
 - **Updater Feed:** [`feeds/blackeye/latest.yml`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/blackeye/latest.yml)
 
 | Target | Package | File | Size | SHA-256 |
 |---|---|---|---|---|
-| Windows 10/11 x64 | One-Click NSIS Installer (.exe) | [Novium-BlackEye-Setup-0.1.3.exe](https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.3/Novium-BlackEye-Setup-0.1.3.exe) | 80.8 MB | `25a7c508de1b61991aa87669194bd31f785d80981ec0947dd3d96795abbc80df` |
-| Windows 10/11 x64 | Differential Blockmap | [Novium-BlackEye-Setup-0.1.3.exe.blockmap](https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.3/Novium-BlackEye-Setup-0.1.3.exe.blockmap) | 86.2 KB | `e1cacc5493097dec2ec8a53eeb1c35f4e100eaf377b336dfda9f98637b1fd75c` |
-| Auto-Updater | Electron Updater Feed | [blackeye.yml](https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.3/blackeye.yml) | 358 B | `e59883c05ffb73f196af3ce66ef82903798b2845748ceb4ac6fd0937a46bfbe8` |
+| Auto-Updater | Electron Updater Feed | [blackeye.yml](https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.4/blackeye.yml) | 358 B | `565a496732637687668dc12787de10a6ec496297c54b38251f8fbd548af5b706` |
 
 ---
 
