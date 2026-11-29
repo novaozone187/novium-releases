@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T19:28:07.696Z",
+  "generatedAt": "2026-11-29T19:30:20.771Z",
   "apps": {
     "horizon": {
-      "version": "0.3.72",
-      "tag": "v0.3.72",
-      "publishedAt": "2026-11-29T19:20:25Z",
+      "version": "0.3.73",
+      "tag": "v0.3.73",
+      "publishedAt": "2026-11-29T19:29:03Z",
       "feedUrl": "https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/horizon/latest.yml",
       "platforms": {
         "win32-x64": {
-          "url": "https://github.com/novaozone187/novium-releases/releases/download/v0.3.72/Novium-Horizon-Setup-0.3.72.exe",
-          "sha512": "fryLo4XgyrODeFptk4ggCSuK8/AhAjp+/fFfkaT18jVfgDG5jpU4WGwmbz8qziiTux+szWEwHMNrNDTjMZE1Ow==",
-          "sha256": "26436f6cebfcaa0b91b15335b778760232df92191dcda64949daada64495d960",
-          "size": 84923875
+          "url": "https://github.com/novaozone187/novium-releases/releases/download/v0.3.73/Novium-Horizon-Setup-0.3.73.exe",
+          "sha512": "X8//c/4Uu2wX+WVae5xHB/C3vi/LuONlEeauChGEIBMx943+z+6Yjhrn6IN/Oa4fkzgNUhwmD4pXaeaN/ozudQ==",
+          "sha256": "a720921aa2469b6f2df2df735a98e160c2c570e3d2bb9a4a07774e501e9a0f14",
+          "size": 84924329
         }
       }
     },
@@ -35,7 +35,14 @@
       "tag": "blackeye-v0.1.7",
       "publishedAt": "2026-11-29T19:27:58Z",
       "feedUrl": "https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/blackeye/latest.yml",
-      "platforms": {}
+      "platforms": {
+        "win32-x64": {
+          "url": "https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.7/Novium-BlackEye-Setup-0.1.7.exe",
+          "sha512": "KG1NS6GFsTJZlJtfG0KfaZ53lOYmv2TTrw7ajCwTe6cdqtSxygsjXmPctNxVXVT7Kygp2gMq24dXK8HJ96B2oA==",
+          "sha256": "e9d528478689da0da84e77df20cb6df94831931a4dfbc6f45016bf42471d0ebe",
+          "size": 84680648
+        }
+      }
     }
   },
   "daemons": {
