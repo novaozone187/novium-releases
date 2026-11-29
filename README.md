@@ -2,14 +2,14 @@
 
 # Novium Releases
 
-[![Latest Horizon](https://img.shields.io/badge/HORIZON-v0.3.71-10b981?style=for-the-badge&labelColor=050608)](https://github.com/novaozone187/novium-releases/releases/latest)
+[![Latest Horizon](https://img.shields.io/badge/HORIZON-v0.3.72-10b981?style=for-the-badge&labelColor=050608)](https://github.com/novaozone187/novium-releases/releases/latest)
 [![Latest Pulsar](https://img.shields.io/badge/PULSAR-v0.1.9-38bdf8?style=for-the-badge&labelColor=050608)](https://github.com/novaozone187/novium-releases/releases/tag/pulsar-v0.1.9)
 [![Latest BlackEye](https://img.shields.io/badge/BLACKEYE-v0.1.6-ef4444?style=for-the-badge&labelColor=050608)](https://github.com/novaozone187/novium-releases/releases/tag/blackeye-v0.1.6)
 [![Downloads Page](https://img.shields.io/badge/WEBSITE-DOWNLOADS-f4f4f5?style=for-the-badge&labelColor=050608)](https://noviumecosystem.vercel.app/download)
 
 Unified binary distribution, auto-updater feeds (`feeds/`), and daemon bundles for **Novium Horizon**, **Novium Pulsar**, **Novium BlackEye**, **pulsar-daemon**, and **blackeye-daemon**.
 
-[**Latest Horizon (v0.3.71)**](https://github.com/novaozone187/novium-releases/releases/latest) • [**All Releases**](https://github.com/novaozone187/novium-releases/releases) • [**Index Manifest (`manifest.json`)**](https://raw.githubusercontent.com/novaozone187/novium-releases/main/manifest.json) • [**Source Repository**](https://github.com/novaozone187/Novium)
+[**Latest Horizon (v0.3.72)**](https://github.com/novaozone187/novium-releases/releases/latest) • [**All Releases**](https://github.com/novaozone187/novium-releases/releases) • [**Index Manifest (`manifest.json`)**](https://raw.githubusercontent.com/novaozone187/novium-releases/main/manifest.json) • [**Source Repository**](https://github.com/novaozone187/Novium)
 
 </div>
 
@@ -19,7 +19,7 @@ Unified binary distribution, auto-updater feeds (`feeds/`), and daemon bundles f
 
 | Component | Latest Tag | Platforms | Update Feed |
 |---|---|---|---|
-| **Novium Horizon** | `v0.3.71` | Windows x64 | [`feeds/horizon/latest.yml`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/horizon/latest.yml) |
+| **Novium Horizon** | `v0.3.72` | Windows x64 | [`feeds/horizon/latest.yml`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/horizon/latest.yml) |
 | **Novium Pulsar** | `pulsar-v0.1.9` | Windows x64 | [`feeds/pulsar/latest.yml`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/pulsar/latest.yml) |
 | **Novium BlackEye** | `blackeye-v0.1.6` | Windows x64 | [`feeds/blackeye/latest.yml`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/blackeye/latest.yml) |
 | **Pulsar Daemon** | `pulsar-daemon-v0.1.4` | Win x64 / Linux x64 | [`feeds/daemons/pulsar-daemon.json`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/daemons/pulsar-daemon.json) |
@@ -30,23 +30,24 @@ Unified binary distribution, auto-updater feeds (`feeds/`), and daemon bundles f
 
 ---
 
-## Latest Release: Novium Horizon v0.3.71
+## Latest Release: Novium Horizon v0.3.72
 
-- **Release Page:** [Novium Horizon v0.3.71](https://github.com/novaozone187/novium-releases/releases/tag/v0.3.71)
+- **Release Page:** [Novium Horizon v0.3.72](https://github.com/novaozone187/novium-releases/releases/tag/v0.3.72)
 - **Published:** `2026-11-29`
 - **Updater Feed:** [`feeds/horizon/latest.yml`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/horizon/latest.yml)
-- **Installer SHA-512:** `NWlNF2arWBRNWLanlN3BUitQMTMs8XO8vrm8gFx+CtPS5A0eqiKwyGZqWvu2hhQI/POohBYF1k18Cs2GTb3sRg==`
+- **Installer SHA-512:** `fryLo4XgyrODeFptk4ggCSuK8/AhAjp+/fFfkaT18jVfgDG5jpU4WGwmbz8qziiTux+szWEwHMNrNDTjMZE1Ow==`
 
 | Target | Package | File | Size | SHA-256 |
 |---|---|---|---|---|
-| Windows 10/11 x64 | One-Click NSIS Installer (.exe) | [Novium-Horizon-Setup-0.3.71.exe](https://github.com/novaozone187/novium-releases/releases/download/v0.3.71/Novium-Horizon-Setup-0.3.71.exe) | 81.0 MB | `5f3a83f79b81770a295773e7774f95296ce4f3580dcdd907e509563cf8986f8d` |
-| Windows 10/11 x64 | Differential Blockmap | [Novium-Horizon-Setup-0.3.71.exe.blockmap](https://github.com/novaozone187/novium-releases/releases/download/v0.3.71/Novium-Horizon-Setup-0.3.71.exe.blockmap) | 86.6 KB | `1ae71a2c03956b3769de04923569c77482097cb35e406899b706a29d4509a7a2` |
-| Auto-Updater | Electron Updater Feed | [latest.yml](https://github.com/novaozone187/novium-releases/releases/download/v0.3.71/latest.yml) | 359 B | `24f45705da6bddee76352c1e431ab839ad45d1fcb7c9d821d4f7021c2686c68f` |
+| Windows 10/11 x64 | One-Click NSIS Installer (.exe) | [Novium-Horizon-Setup-0.3.72.exe](https://github.com/novaozone187/novium-releases/releases/download/v0.3.72/Novium-Horizon-Setup-0.3.72.exe) | 81.0 MB | `26436f6cebfcaa0b91b15335b778760232df92191dcda64949daada64495d960` |
+| Windows 10/11 x64 | Differential Blockmap | [Novium-Horizon-Setup-0.3.72.exe.blockmap](https://github.com/novaozone187/novium-releases/releases/download/v0.3.72/Novium-Horizon-Setup-0.3.72.exe.blockmap) | 86.6 KB | `8328102265e0673fe0700bd2b8e1b578db0185eb14965fe3cac75cb9e400c778` |
+| Auto-Updater | Electron Updater Feed | [latest.yml](https://github.com/novaozone187/novium-releases/releases/download/v0.3.72/latest.yml) | 359 B | `2e3ac1cf4438545815cdaa4ef391052f7ef4c54b85e41787c2bb6726fc6e6b5b` |
 
-### Release Notes (v0.3.71)
+### Release Notes (v0.3.72)
 
-### Fixes
-- **Update all** in **Novium apps** now tracks Horizon download progress live, waits for Horizon's self-update download alongside Pulsar/BlackEye, and automatically restarts Horizon to apply its own update once all companion updates finish.
+### UI & Emblem Improvements
+- Cleaned up **Novium apps** (EcosystemHub): removed redundant pill badges, borders, and daemon status noise in favor of a quiet borderless tonal layout.
+- Updated to the simplified circle-eye BlackEye emblem reflecting live open/closed protection status.
 
 ---
 
@@ -72,6 +73,8 @@ Unified binary distribution, auto-updater feeds (`feeds/`), and daemon bundles f
 
 | Target | Package | File | Size | SHA-256 |
 |---|---|---|---|---|
+| Windows 10/11 x64 | One-Click NSIS Installer (.exe) | [Novium-BlackEye-Setup-0.1.6.exe](https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.6/Novium-BlackEye-Setup-0.1.6.exe) | 80.8 MB | `af6c440dd708b36b3d95092344950b5011d5ccde914134857c9b225d46153366` |
+| Windows 10/11 x64 | Differential Blockmap | [Novium-BlackEye-Setup-0.1.6.exe.blockmap](https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.6/Novium-BlackEye-Setup-0.1.6.exe.blockmap) | 86.2 KB | `d38ec8e9cb54766d90a087eb7e5ac8fb649bd79b163d528b4163302e34de8a5f` |
 | Auto-Updater | Electron Updater Feed | [blackeye.yml](https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.6/blackeye.yml) | 358 B | `df52e3b1f170b5e9fbdc0dd3be94ebc2ab82185103719b6259984ecf1c6f50ee` |
 
 ---
@@ -106,11 +109,11 @@ Unified binary distribution, auto-updater feeds (`feeds/`), and daemon bundles f
 
 | Tag | Published | Installer (.exe) |
 |---|---|---|
+| [v0.3.72](https://github.com/novaozone187/novium-releases/releases/tag/v0.3.72) | 2026-11-29 | [Novium-Horizon-Setup-0.3.72.exe](https://github.com/novaozone187/novium-releases/releases/download/v0.3.72/Novium-Horizon-Setup-0.3.72.exe) (81.0 MB) |
 | [v0.3.71](https://github.com/novaozone187/novium-releases/releases/tag/v0.3.71) | 2026-11-29 | [Novium-Horizon-Setup-0.3.71.exe](https://github.com/novaozone187/novium-releases/releases/download/v0.3.71/Novium-Horizon-Setup-0.3.71.exe) (81.0 MB) |
 | [v0.3.70](https://github.com/novaozone187/novium-releases/releases/tag/v0.3.70) | 2026-11-29 | [Novium-Horizon-Setup-0.3.70.exe](https://github.com/novaozone187/novium-releases/releases/download/v0.3.70/Novium-Horizon-Setup-0.3.70.exe) (81.0 MB) |
 | [v0.3.69](https://github.com/novaozone187/novium-releases/releases/tag/v0.3.69) | 2026-11-29 | [Novium-Horizon-Setup-0.3.69.exe](https://github.com/novaozone187/novium-releases/releases/download/v0.3.69/Novium-Horizon-Setup-0.3.69.exe) (81.0 MB) |
 | [v0.3.68](https://github.com/novaozone187/novium-releases/releases/tag/v0.3.68) | 2026-11-29 | [Novium-Horizon-Setup-0.3.68.exe](https://github.com/novaozone187/novium-releases/releases/download/v0.3.68/Novium-Horizon-Setup-0.3.68.exe) (81.0 MB) |
-| [v0.3.67](https://github.com/novaozone187/novium-releases/releases/tag/v0.3.67) | 2026-11-29 | [Novium-Horizon-Setup-0.3.67.exe](https://github.com/novaozone187/novium-releases/releases/download/v0.3.67/Novium-Horizon-Setup-0.3.67.exe) (81.0 MB) |
 
 Full archive: [`novaozone187/novium-releases/releases`](https://github.com/novaozone187/novium-releases/releases)
 
@@ -119,5 +122,5 @@ Full archive: [`novaozone187/novium-releases/releases`](https://github.com/novao
 ## Verify Integrity (PowerShell)
 
 ```powershell
-Get-FileHash -Path "Novium-Horizon-Setup-0.3.71.exe" -Algorithm SHA256
+Get-FileHash -Path "Novium-Horizon-Setup-0.3.72.exe" -Algorithm SHA256
 ```
