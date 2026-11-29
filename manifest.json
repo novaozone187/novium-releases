@@ -1,13 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T19:39:45.146Z",
+  "generatedAt": "2026-11-29T19:40:05.434Z",
   "apps": {
     "horizon": {
       "version": "0.3.74",
       "tag": "v0.3.74",
       "publishedAt": "2026-11-29T19:38:34Z",
       "feedUrl": "https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/horizon/latest.yml",
-      "platforms": {}
+      "platforms": {
+        "win32-x64": {
+          "url": "https://github.com/novaozone187/novium-releases/releases/download/v0.3.74/Novium-Horizon-Setup-0.3.74.exe",
+          "sha512": "/VVIKTDJua5SsAAzIJRVqgnpZsg9HLFanIeEbN0CLMi/yHkrDwPnFkfLwXYw4tzGsGgT0JiBkyS+fLVUQ25qTw==",
+          "sha256": "c37f139a0acef2f2e1e7af77ebaf306ee6fa631d4c304a44e854a49a36084e1e",
+          "size": 84924102
+        }
+      }
     },
     "pulsar": {
       "version": "0.1.9",

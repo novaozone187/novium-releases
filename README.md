@@ -34,9 +34,12 @@ Unified binary distribution, auto-updater feeds (`feeds/`), and daemon bundles f
 - **Release Page:** [Novium Horizon v0.3.74](https://github.com/novaozone187/novium-releases/releases/tag/v0.3.74)
 - **Published:** `2026-11-29`
 - **Updater Feed:** [`feeds/horizon/latest.yml`](https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/horizon/latest.yml)
+- **Installer SHA-512:** `/VVIKTDJua5SsAAzIJRVqgnpZsg9HLFanIeEbN0CLMi/yHkrDwPnFkfLwXYw4tzGsGgT0JiBkyS+fLVUQ25qTw==`
 
 | Target | Package | File | Size | SHA-256 |
 |---|---|---|---|---|
+| Windows 10/11 x64 | One-Click NSIS Installer (.exe) | [Novium-Horizon-Setup-0.3.74.exe](https://github.com/novaozone187/novium-releases/releases/download/v0.3.74/Novium-Horizon-Setup-0.3.74.exe) | 81.0 MB | `c37f139a0acef2f2e1e7af77ebaf306ee6fa631d4c304a44e854a49a36084e1e` |
+| Windows 10/11 x64 | Differential Blockmap | [Novium-Horizon-Setup-0.3.74.exe.blockmap](https://github.com/novaozone187/novium-releases/releases/download/v0.3.74/Novium-Horizon-Setup-0.3.74.exe.blockmap) | 86.6 KB | `092bcf3227ef7750f8034034d2a661fc6b1f410195d5bf558f3de656b6639c17` |
 | Auto-Updater | Electron Updater Feed | [latest.yml](https://github.com/novaozone187/novium-releases/releases/download/v0.3.74/latest.yml) | 359 B | `679bc2033897d72e53092d7dee0811cdee29990425b44978df4338be60ac2ef4` |
 
 ### Release Notes (v0.3.74)
@@ -91,7 +94,7 @@ Unified binary distribution, auto-updater feeds (`feeds/`), and daemon bundles f
 
 | Tag | Published | Installer (.exe) |
 |---|---|---|
-| [v0.3.74](https://github.com/novaozone187/novium-releases/releases/tag/v0.3.74) | 2026-11-29 | — |
+| [v0.3.74](https://github.com/novaozone187/novium-releases/releases/tag/v0.3.74) | 2026-11-29 | [Novium-Horizon-Setup-0.3.74.exe](https://github.com/novaozone187/novium-releases/releases/download/v0.3.74/Novium-Horizon-Setup-0.3.74.exe) (81.0 MB) |
 | [v0.3.73](https://github.com/novaozone187/novium-releases/releases/tag/v0.3.73) | 2026-11-29 | [Novium-Horizon-Setup-0.3.73.exe](https://github.com/novaozone187/novium-releases/releases/download/v0.3.73/Novium-Horizon-Setup-0.3.73.exe) (81.0 MB) |
 | [v0.3.72](https://github.com/novaozone187/novium-releases/releases/tag/v0.3.72) | 2026-11-29 | [Novium-Horizon-Setup-0.3.72.exe](https://github.com/novaozone187/novium-releases/releases/download/v0.3.72/Novium-Horizon-Setup-0.3.72.exe) (81.0 MB) |
 | [v0.3.71](https://github.com/novaozone187/novium-releases/releases/tag/v0.3.71) | 2026-11-29 | [Novium-Horizon-Setup-0.3.71.exe](https://github.com/novaozone187/novium-releases/releases/download/v0.3.71/Novium-Horizon-Setup-0.3.71.exe) (81.0 MB) |

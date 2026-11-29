@@ -1,8 +1,8 @@
-version: 0.3.73
+version: 0.3.74
 files:
-  - url: https://github.com/novaozone187/novium-releases/releases/download/v0.3.73/Novium-Horizon-Setup-0.3.73.exe
-    sha512: X8//c/4Uu2wX+WVae5xHB/C3vi/LuONlEeauChGEIBMx943+z+6Yjhrn6IN/Oa4fkzgNUhwmD4pXaeaN/ozudQ==
-    size: 84924329
-path: https://github.com/novaozone187/novium-releases/releases/download/v0.3.73/Novium-Horizon-Setup-0.3.73.exe
-sha512: X8//c/4Uu2wX+WVae5xHB/C3vi/LuONlEeauChGEIBMx943+z+6Yjhrn6IN/Oa4fkzgNUhwmD4pXaeaN/ozudQ==
-releaseDate: '2026-11-29T19:25:48.242Z'
+  - url: https://github.com/novaozone187/novium-releases/releases/download/v0.3.74/Novium-Horizon-Setup-0.3.74.exe
+    sha512: /VVIKTDJua5SsAAzIJRVqgnpZsg9HLFanIeEbN0CLMi/yHkrDwPnFkfLwXYw4tzGsGgT0JiBkyS+fLVUQ25qTw==
+    size: 84924102
+path: https://github.com/novaozone187/novium-releases/releases/download/v0.3.74/Novium-Horizon-Setup-0.3.74.exe
+sha512: /VVIKTDJua5SsAAzIJRVqgnpZsg9HLFanIeEbN0CLMi/yHkrDwPnFkfLwXYw4tzGsGgT0JiBkyS+fLVUQ25qTw==
+releaseDate: '2026-11-29T19:34:59.180Z'
