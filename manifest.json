@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T14:32:04.364Z",
+  "generatedAt": "2026-11-29T14:34:34.829Z",
   "apps": {
     "horizon": {
-      "version": "0.3.66",
-      "tag": "v0.3.66",
-      "publishedAt": "2026-11-29T14:17:35Z",
+      "version": "0.3.67",
+      "tag": "v0.3.67",
+      "publishedAt": "2026-11-29T14:33:15Z",
       "feedUrl": "https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/horizon/latest.yml",
       "platforms": {
         "win32-x64": {
-          "url": "https://github.com/novaozone187/novium-releases/releases/download/v0.3.66/Novium-Horizon-Setup-0.3.66.exe",
-          "sha512": "UNtxRm6Gvi9gxH8PsDJyKum5E5hXwY4JfVSr2uZwtaAnAaNSQDl8wJzxZjB9NpvevkgaG2gh4N+GS0L0Fl9qoA==",
-          "sha256": "92bdfe7d55fc2c516359f6552ddff6ec26df9f884ec9e674e018f38c1d4f4641",
-          "size": 84921107
+          "url": "https://github.com/novaozone187/novium-releases/releases/download/v0.3.67/Novium-Horizon-Setup-0.3.67.exe",
+          "sha512": "Vy5CkUh0mntUvle42Ou7jW00HDa3jBpbOPMEQn7QpKL7tN/AnHuS0FIl12zopzVNGtykDADcEtSBSeawQgel2g==",
+          "sha256": "059055973f981197daa0c267a37917052cff5a2275974bbd5e65fd8ce7d91ded",
+          "size": 84921627
         }
       }
     },
@@ -21,7 +21,14 @@
       "tag": "pulsar-v0.1.8",
       "publishedAt": "2026-11-29T14:31:55Z",
       "feedUrl": "https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/pulsar/latest.yml",
-      "platforms": {}
+      "platforms": {
+        "win32-x64": {
+          "url": "https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.8/Novium-Pulsar-Setup-0.1.8.exe",
+          "sha512": "2V9O/EKeXPHSAYwcdDGz/ILwQ1fHsbIX97yjNFY/qsd9ufjioHPhlz4L9aihuTzkV4PIjZph075/02hwhmDC8g==",
+          "sha256": "11bd8a437b4766143f5d15df44204c2354b824acceb53408d386217043e5d2a1",
+          "size": 103055268
+        }
+      }
     },
     "blackeye": {
       "version": "0.1.4",
