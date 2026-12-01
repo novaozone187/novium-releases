@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T17:50:07.930Z",
+  "generatedAt": "2026-12-01T17:50:29.655Z",
   "apps": {
     "horizon": {
       "version": "0.3.75",
@@ -21,21 +21,21 @@
       "tag": "pulsar-v0.1.18",
       "publishedAt": "2026-12-01T17:49:54Z",
       "feedUrl": "https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/pulsar/latest.yml",
-      "platforms": {}
-    },
-    "blackeye": {
-      "version": "0.1.10",
-      "tag": "blackeye-v0.1.10",
-      "publishedAt": "2026-11-29T21:30:47Z",
-      "feedUrl": "https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/blackeye/latest.yml",
       "platforms": {
         "win32-x64": {
-          "url": "https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.10/Novium-BlackEye-Setup-0.1.10.exe",
-          "sha512": "weX9rrFuubkM/L/3rvBFuvMhU8AE0KR2TIFvHsudFlK5AdR6ScYttIJG0+RU9ai/Sm3R3fhsESPPazYgjzsqpA==",
-          "sha256": "e24d437f140f070082a88b8b6040df6cbd7a6a2531b552239f25c9c13e20edb3",
-          "size": 84683846
+          "url": "https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.18/Novium-Pulsar-Setup-0.1.18.exe",
+          "sha512": "jwmyqUTw+weEwBP3G6Nt0h0a4scl5x2HmsA2SAJLDZLM0mA4b6PDhmNT0SVU+OtA0sUePSE9gCWQwZKx9/bz8Q==",
+          "sha256": "0bde6573a06f12543981ff6067852c2c2ce58e3866959202e524b2060ea74391",
+          "size": 103115714
         }
       }
+    },
+    "blackeye": {
+      "version": "0.1.11",
+      "tag": "blackeye-v0.1.11",
+      "publishedAt": "2026-12-01T17:50:17Z",
+      "feedUrl": "https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/blackeye/latest.yml",
+      "platforms": {}
     }
   },
   "daemons": {
