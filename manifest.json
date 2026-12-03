@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T16:07:11.023Z",
+  "generatedAt": "2026-12-03T17:47:48.364Z",
   "apps": {
     "horizon": {
       "version": "0.3.80",
@@ -17,16 +17,16 @@
       }
     },
     "pulsar": {
-      "version": "0.1.22",
-      "tag": "pulsar-v0.1.22",
-      "publishedAt": "2026-12-03T16:06:33Z",
+      "version": "0.1.23",
+      "tag": "pulsar-v0.1.23",
+      "publishedAt": "2026-12-03T17:47:36Z",
       "feedUrl": "https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/pulsar/latest.yml",
       "platforms": {
         "win32-x64": {
-          "url": "https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.22/Novium-Pulsar-Setup-0.1.22.exe",
-          "sha512": "pdLI5dchVt/v6kAlQ2m/s7wLfx02FMgRRtzaBMg7e+BAU/JLykDJHAs2T+swinj3W87f+BDFV2ICz3QnPurvUA==",
-          "sha256": "e6871e3cd6dfd24eac9aab236c94ea8046d45f18da908c2e9669de644cf8ddd1",
-          "size": 104274438
+          "url": "https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.23/Novium-Pulsar-Setup-0.1.23.exe",
+          "sha512": "0UknD3xOf6yYrtUXZV/+sH8Yno6Ams4jqohL+7ip80LZzUQXgckX1XHDNy3DXgeJioaW8MRUxZdH8JfEDhpC4A==",
+          "sha256": "4f262aa571204fd2cd75966110b563e29ce85d925554aaf4fbc2539a48036586",
+          "size": 104266560
         }
       }
     },
