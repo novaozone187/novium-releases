@@ -1,8 +1,8 @@
-version: 0.1.24
+version: 0.1.25
 files:
-  - url: https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.24/Novium-Pulsar-Setup-0.1.24.exe
-    sha512: SwRPIzMk6ALjOW6bMc7GExevtPtxTVz2xMhdVCpVF6vIv8QL5w4p9sXk9xleZuNefVsA51pmHNy4d0OpoLjKlQ==
-    size: 104269572
-path: https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.24/Novium-Pulsar-Setup-0.1.24.exe
-sha512: SwRPIzMk6ALjOW6bMc7GExevtPtxTVz2xMhdVCpVF6vIv8QL5w4p9sXk9xleZuNefVsA51pmHNy4d0OpoLjKlQ==
-releaseDate: '2026-12-03T17:51:33.554Z'
+  - url: https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.25/Novium-Pulsar-Setup-0.1.25.exe
+    sha512: WteyGTqN4E5GwQMxNfNh2Gw4IDBW+OHYvado9jKlYID4iJ4BjpezB64xYLakha61rHx1gw+8tLk3kfwHIOA4LQ==
+    size: 104269289
+path: https://github.com/novaozone187/novium-releases/releases/download/pulsar-v0.1.25/Novium-Pulsar-Setup-0.1.25.exe
+sha512: WteyGTqN4E5GwQMxNfNh2Gw4IDBW+OHYvado9jKlYID4iJ4BjpezB64xYLakha61rHx1gw+8tLk3kfwHIOA4LQ==
+releaseDate: '2026-12-03T17:59:52.335Z'
