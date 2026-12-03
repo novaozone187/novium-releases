@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T15:30:41.254Z",
+  "generatedAt": "2026-12-03T15:31:05.920Z",
   "apps": {
     "horizon": {
       "version": "0.3.78",
@@ -31,16 +31,16 @@
       }
     },
     "blackeye": {
-      "version": "0.1.12",
-      "tag": "blackeye-v0.1.12",
-      "publishedAt": "2026-12-01T20:38:14Z",
+      "version": "0.1.13",
+      "tag": "blackeye-v0.1.13",
+      "publishedAt": "2026-12-03T15:30:47Z",
       "feedUrl": "https://raw.githubusercontent.com/novaozone187/novium-releases/main/feeds/blackeye/latest.yml",
       "platforms": {
         "win32-x64": {
-          "url": "https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.12/Novium-BlackEye-Setup-0.1.12.exe",
-          "sha512": "U3m8iP0i08vYuU5Q/fBBtti625ICAfBSi1HGHDW9EuoH4WLDHq0Lk8oC2WlbMVbxWUpQA6nanCXb3FKHpq/J2Q==",
-          "sha256": "b7a4856b02550d74b76787771514bce8a0e68275a6facbaec936f1215b23631a",
-          "size": 84683822
+          "url": "https://github.com/novaozone187/novium-releases/releases/download/blackeye-v0.1.13/Novium-BlackEye-Setup-0.1.13.exe",
+          "sha512": "2Owj3PILQWzvS0KBI0f7s7PhAAvBQDlpjWl2C7s6En1z7X7hn8ajV2KkmCtju1zxlICidaHalBU9f8fYn6oRfw==",
+          "sha256": "196f4fcc2d108448df94665786b6ba7770e0292c94703d326fca6dcbe995e950",
+          "size": 85981475
         }
       }
     }
